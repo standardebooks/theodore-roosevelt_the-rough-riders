@@ -62,8 +62,8 @@
 		<dc:contributor id="artist">Fedor Encke</dc:contributor>
 		<meta property="file-as" refines="#artist">Encke, Fedor</meta>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Dagny Wilson</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Wilson, Dagny</meta>
+		<dc:contributor id="transcriber-1">Dagny</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Dagny</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">Mike Colagrosso</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Colagrosso, Mike</meta>
